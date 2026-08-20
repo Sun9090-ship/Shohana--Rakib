@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary Shohana & Rakib ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif}
+body{min-height:100vh;display:flex;justify-content:center;align-items:center;background:linear-gradient(135deg,#ffd6e7,#fff0f5,#ffe4ec);overflow:hidden}
+.heart{position:fixed;bottom:-20px;font-size:22px;animation:float 6s linear infinite;opacity:.7}
+@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}20%{opacity:1}100%{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.card{width:90%;max-width:440px;background:rgba(255,255,255,.94);padding:35px 25px;text-align:center;border-radius:30px;box-shadow:0 15px 40px rgba(150,60,90,.2);position:relative;z-index:10;animation:appear 1s ease}
+@keyframes appear{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+.ring{font-size:65px;animation:ring 2s infinite}
+@keyframes ring{0%,100%{transform:rotate(0)}25%{transform:rotate(-10deg)}75%{transform:rotate(10deg)}}
+h1{color:#d6336c;margin:15px 0 8px;font-size:30px}
+.names{color:#b02a58;font-size:21px;font-weight:bold;margin-bottom:8px}
+.subtitle{color:#777;font-size:15px;margin-bottom:25px}
+button{border:none;padding:13px 25px;border-radius:30px;background:linear-gradient(45deg,#d6336c,#ff6f9c);color:white;font-size:15px;cursor:pointer;box-shadow:0 8px 20px rgba(214,51,108,.25);transition:.3s}
+button:hover{transform:translateY(-3px) scale(1.03)}
+.letter{display:none;margin-top:25px;padding:22px;background:#fff5f8;border-radius:20px;border:1px solid #ffd1df;animation:slideUp .8s ease}
+@keyframes slideUp{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}
+.letter h2{color:#c2255c;margin-bottom:15px}
+.letter p{color:#555;line-height:1.8;font-size:14px}
+.surprise{display:none;margin-top:20px;animation:pop .7s ease}
+@keyframes pop{0%{transform:scale(0)}80%{transform:scale(1.1)}100%{transform:scale(1)}}
+.surprise h3{color:#d6336c;font-size:23px;margin-bottom:10px}
+.final-message{color:#666;line-height:1.7;font-size:14px}
+.signature{margin-top:15px;color:#d6336c;font-weight:bold}
+</style>
+</head>
+<body>
+
+<div class="heart" style="left:10%;animation-delay:0s">❤️</div>
+<div class="heart" style="left:25%;animation-delay:2s">💕</div>
+<div class="heart" style="left:45%;animation-delay:4s">💗</div>
+<div class="heart" style="left:65%;animation-delay:1s">💖</div>
+<div class="heart" style="left:85%;animation-delay:3s">❤️</div>
+
+<div class="card">
+<div class="ring">💍</div>
+<h1>Happy Anniversary ❤️</h1>
+<div class="names">Shohana & Rakib</div>
+<p class="subtitle">A little surprise for a beautiful couple ✨</p>
+
+<button onclick="openLetter()">💌 Open Your Surprise</button>
+
+<div class="letter" id="letter">
+<h2>Dear Shohana & Rakib 💕</h2>
+<p>
+Happy Anniversary to two beautiful souls! ❤️<br><br>
+Shohana আপু ও Rakib ভাইয়া, তোমাদের এই বিশেষ দিনে
+রইলো অনেক অনেক ভালোবাসা ও শুভকামনা।
+তোমাদের পথচলা যেন সবসময় ভালোবাসা, বিশ্বাস,
+সম্মান আর হাসিতে ভরে থাকে। 🌸<br><br>
+জীবনের প্রতিটি নতুন দিন যেন তোমাদের একে অপরের
+আরও কাছাকাছি নিয়ে আসে এবং তোমাদের প্রতিটি
+ছোট মুহূর্ত একদিন সুন্দর স্মৃতিতে পরিণত হয়। ✨
+</p><br>
+<button onclick="showSurprise()">🎁 One More Surprise</button>
+</div>
+
+<div class="surprise" id="surprise">
+<h3>💖 A Little Reminder 💖</h3>
+<p class="final-message">
+Perfect relationships don't mean having a perfect life.<br>
+They mean having someone beside you through every imperfect moment. ❤️<br><br>
+May your love grow stronger with every passing year,
+and may you always choose each other, again and again. 🌹
+</p>
+<p class="signature">
+Lots of love for you both! ❤️<br>
+— Your Little Sister 🥰
+</p>
+</div>
+</div>
+
+<script>
+function openLetter(){
+    document.getElementById("letter").style.display="block";
+}
+function showSurprise(){
+    document.getElementById("surprise").style.display="block";
+    for(let i=0;i<15;i++){
+        const heart=document.createElement("div");
+        heart.innerHTML="❤️";
+        heart.classList.add("heart");
+        heart.style.left=Math.random()*100+"%";
+        heart.style.animationDuration=(Math.random()*3+3)+"s";
+        document.body.appendChild(heart);
+        setTimeout(()=>heart.remove(),6000);
+    }
+}
+</script>
+</body>
+</html>
